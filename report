@@ -1,0 +1,32 @@
+Weekly report card for [ACCOUNT NAME]. Last 7 completed days, compared with the 7 days before.
+Target CPA: [$ amount, or "none yet, use the account average"]
+
+This is a new account with low purchase volume, so grade on three levels, not CPA alone.
+
+1. Headline numbers (visual KPI strip, vs prior week):
+   Spend, CPA/CAC (cost per purchase), purchases + ROAS, CTR (all) and outbound CTR,
+   plus the funnel: outbound clicks > add to carts > checkouts > purchases.
+   Also show cost per add to cart and click-to-cart rate as this week's account baseline.
+
+2. Grade every ad that spent, ranked by spend, into one of four buckets:
+   - Winner: past the account's spend threshold or 3+ purchases AND at/under target CPA. Scale.
+   - Promising: purchases below the volume bar, or cost per add to cart better than the
+     account average. Give it budget to prove itself.
+   - Almost there: reach and CPM better than average, but click-to-cart below average.
+     The angle lands but the message, offer or page isn't closing. Iterate, keep the angle.
+   - Cut: below average on both reach and intent after fair spend.
+   Flag separately: ads with high CTR but almost no add to carts (click quality issue),
+   and any converting ad that is currently paused.
+
+3. Show the ads visually with spend, reach, frequency, CPM, outbound CTR, add to carts,
+   purchases and CPA on each card, tagged with their bucket.
+
+4. Read the angles, not just the ads: which messaging themes, formats and funnel stages
+   show up in "Almost there" vs "Promising"? Call something a pattern only if it repeats.
+
+5. Recommendations for this week (max 5): what to scale, what to cut, and 1-2 iterations
+   on the "Almost there" angles. Each iteration has 3 variations that change one element only.
+
+Rules: use reach (not impressions) when available, and say if it wasn't. Treat anything under
+the spend threshold as an early signal, not a winner. Keep the summary short and lead with
+the one or two things that change a decision.
